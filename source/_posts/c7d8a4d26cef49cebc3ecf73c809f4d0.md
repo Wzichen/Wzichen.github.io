@@ -2,7 +2,8 @@
 layout: post
 title: 使用机理建模的层析填料的概率压力-流操作空间
 abbrlink: c7d8a4d26cef49cebc3ecf73c809f4d0
-tags: []
+tags:
+  - 层析机理建模
 categories:
   - Articles
 date: 1792542502906
